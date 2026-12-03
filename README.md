@@ -12,7 +12,7 @@ StudyFlow is a deterministic learning scheduler developed collaboratively during
 * **Real-Time Data Management:** Utilizes a cloud-based backend powered by **Supabase** for fast, secure, and synchronized user data storage.
 
 ## Tech Stack
-* **Frontend/Framework:** [e.g., React / Next.js / Node.js]
+* **Frontend/Framework:** HTML, CSS, JavaScript
 * **Database & Backend (BaaS):** Supabase (PostgreSQL)
 * **Calendar Integration:** `.ics` file generation and parsing
 * **Core Logic:** Deterministic scheduling algorithm
